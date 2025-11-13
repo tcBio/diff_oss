@@ -1,0 +1,18 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.35.0
+tokenizers>=0.14.0
+
+# Training
+accelerate>=0.24.0
+
+# Data processing
+datasets>=2.14.0
+numpy>=1.24.0
+
+# Monitoring
+tensorboard>=2.14.0
+tqdm>=4.66.0
+
+# Utilities
+pyyaml>=6.0
